@@ -96,6 +96,7 @@ ift.px-cloud.net
 gateway.instagram.com
 graph.instagram.com
 matomo.org
+hugh.cdn.rumble.cloud
 
 
 #
