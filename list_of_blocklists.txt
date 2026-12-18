@@ -100,4 +100,5 @@ https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/s
 https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/windows
 https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/xiaomi
 https://raw.githubusercontent.com/nextdns/cname-cloaking-blocklist/master/domains
+https://netapi.com/api2/netapi-compromised-domains.txt
 
